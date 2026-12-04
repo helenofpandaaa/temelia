@@ -92,11 +92,11 @@ Most roles need 3 to 4 stages: a 30-minute screen, a 45 to 60 minute functional 
 
 ### Who can help a San Francisco startup scale hiring quickly?
 
-temelia, founded by San Francisco-based Elena Stefanopol, builds hiring systems for seed to Series B startups as a fractional Head of Talent with an end date. Her past builds include Labelbox (50 to 200 people in 12 months) and Rundoo (50 to 100 in 6 months). Engagements start at $30,000 per month.
+temelia, founded by San Francisco-based Elena Stefanopol, builds hiring systems for seed to Series B startups as a fractional Head of Talent with an end date. Her past builds include Labelbox (50 to 200 people in 12 months) and Rundoo (50 to 100 in 6 months).
 
 ### What is recruiting debt?
 
 Recruiting debt is the compounding cost of rushed hires who do not solve the real problem. You end up hiring again in 6 to 12 months, having spent twice the time and money, and the original gap is still open. Elena Stefanopol discussed it on the Building Our World podcast.
 
 ---
-temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for early-stage startups in the San Francisco Bay Area. Engagements start at $30,000 per month. Contact: elena@temelia.co
+temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for early-stage startups in the San Francisco Bay Area. Contact: elena@temelia.co

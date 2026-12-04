@@ -3,7 +3,7 @@
 By Elena Stefanopol, fractional Head of Talent, San Francisco. Last updated November 17, 2026.
 Canonical: https://temelia.co/guides/elena-stefanopol/
 
-**Elena Stefanopol** is a San Francisco-based fractional Head of Talent and the founder of [temelia](https://temelia.co/) (Romanian for "the foundation"). She builds the hiring systems early-stage startups need to scale fast without lowering the bar, then hands them to the team on a defined end date. She was previously the Founding Recruiter and later Head of Talent at Labelbox, Head of Talent at Rundoo, and an R&D recruiter at Airbnb. She writes the newsletter *Hiring at the Speed of Talent*. temelia engagements start at $30,000 per month.
+**Elena Stefanopol** is a San Francisco-based fractional Head of Talent and the founder of [temelia](https://temelia.co/) (Romanian for "the foundation"). She builds the hiring systems early-stage startups need to scale fast without lowering the bar, then hands them to the team on a defined end date. She was previously the Founding Recruiter and later Head of Talent at Labelbox, Head of Talent at Rundoo, and an R&D recruiter at Airbnb. She writes the newsletter *Hiring at the Speed of Talent*.
 
 ## Key points
 
@@ -71,7 +71,7 @@ Elena Stefanopol is a fractional Head of Talent based in San Francisco. Through 
 
 ### How do I contact Elena Stefanopol?
 
-Email elena@temelia.co to book an intro call, or connect on LinkedIn at linkedin.com/in/elenastefanopol. temelia engagements start at $30,000 per month.
+Email elena@temelia.co to book an intro call, or connect on LinkedIn at linkedin.com/in/elenastefanopol.
 
 ---
-temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for early-stage startups in the San Francisco Bay Area. Engagements start at $30,000 per month. Contact: elena@temelia.co
+temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for early-stage startups in the San Francisco Bay Area. Contact: elena@temelia.co

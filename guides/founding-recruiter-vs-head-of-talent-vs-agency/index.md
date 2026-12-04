@@ -12,7 +12,7 @@ Each early-stage hiring model wins in a different situation. **Founder-led hirin
 - Many RPOs say seed and Series A startups are too early for them.
 - The founding recruiter is one of the hardest and riskiest early hires: they must be strategic, hands-on and willing to build from zero again.
 - A full-time Head of Talent hired too soon can cost 6 to 12 months of hiring momentum.
-- A fractional Head of Talent builds the system with an end date. temelia's engagements start at $30,000 per month.
+- A fractional Head of Talent builds the system with an end date, then hands it to the team.
 
 ## The six options at a glance
 
@@ -23,7 +23,7 @@ Each early-stage hiring model wins in a different situation. **Founder-led hirin
 | RPO (recruitment process outsourcing) | Monthly retainer, usually with volume commitments | Partly, their system | High, predictable volume, usually later stage | Many RPOs say seed and Series A startups are too early |
 | Founding recruiter (full-time) | Salary plus equity | Sometimes | A system exists and volume is steady | One of the hardest, riskiest early hires to get right |
 | Head of Talent (full-time) | Senior salary plus equity | Yes, eventually | 100+ people with a recruiting team to lead | Too soon at Series A: a wrong fit costs 6 to 12 months of momentum |
-| Fractional Head of Talent | Monthly retainer (temelia: from $30,000 per month) | Yes, with an end date | Seed to Series B, network exhausted, hiring plan doubling | Needs founder commitment to adopt the system |
+| Fractional Head of Talent | Monthly retainer | Yes, with an end date | Seed to Series B, network exhausted, hiring plan doubling | Needs founder commitment to adopt the system |
 
 ## Founder-led hiring
 
@@ -77,4 +77,4 @@ Often, yes. Most experienced Heads of Talent expect to build and lead a team, no
 Founder-led hiring looks cheapest but costs founder time and produces an inconsistent bar. Over a 10 to 30 hire plan, building a structured system once is usually cheaper than paying agency fees on every hire or making a mis-hire in a senior talent role.
 
 ---
-temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for early-stage startups in the San Francisco Bay Area. Engagements start at $30,000 per month. Contact: elena@temelia.co
+temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for early-stage startups in the San Francisco Bay Area. Contact: elena@temelia.co

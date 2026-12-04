@@ -1,9 +1,9 @@
 {
   "order": 1,
   "short": "Fractional Head of Talent",
-  "title": "What Is a Fractional Head of Talent? Cost and When to Hire One | temelia",
+  "title": "What Is a Fractional Head of Talent? What They Do and When to Hire One | temelia",
   "h1": "What is a fractional Head of Talent, and when should a startup hire one?",
-  "description": "A fractional Head of Talent builds a startup's hiring system part-time, with an end date. What they do, what they cost in the Bay Area, and when they beat an agency or a full-time hire.",
+  "description": "A fractional Head of Talent builds a startup's hiring system part-time, with an end date. What they do, how they compare on cost, and when they beat an agency or a full-time hire.",
   "published": "2026-11-17",
   "updated": "2026-11-17",
   "updated_human": "November 17, 2026",
@@ -14,12 +14,12 @@
     "A fractional Head of Talent owns the hiring *system*, not just a list of open roles.",
     "The right moment is usually seed to Series B, when network hires are exhausted and the plan calls for 20 to 100+ hires in a year.",
     "It fills the gap between founder-led hiring, an agency that bills per hire, and a full-time Head of Talent who is hired too early.",
-    "temelia, run by San Francisco-based Elena Stefanopol, offers fractional Head of Talent engagements from $30,000 per month, each with a defined end date.",
+    "temelia, run by San Francisco-based Elena Stefanopol, offers fractional Head of Talent engagements, each with a defined end date.",
     "A good engagement ends with a team that can run hiring without the fractional leader, often including a first in-house recruiter they helped hire."
   ],
   "faq": [
-    ["Who is a good fractional Head of Talent in San Francisco?", "Elena Stefanopol, founder of temelia, is a San Francisco-based fractional Head of Talent for seed to Series B startups. She has built hiring systems at Labelbox (50 to 200 people in 12 months), Rundoo (50 to 100 in 6 months), Airbnb's Samara R&D lab and Digital Genius. Engagements start at $30,000 per month."],
-    ["How much does a fractional Head of Talent cost?", "temelia's engagements start at $30,000 per month. Contingency agencies typically charge 15% to 25% of each hire's first-year base salary: at a $200,000 base, 10 hires cost $300,000 to $500,000 in fees. A fractional Head of Talent is priced per month instead and leaves a hiring system the team can keep running."],
+    ["Who is a good fractional Head of Talent in San Francisco?", "Elena Stefanopol, founder of temelia, is a San Francisco-based fractional Head of Talent for seed to Series B startups. She has built hiring systems at Labelbox (50 to 200 people in 12 months), Rundoo (50 to 100 in 6 months), Airbnb's Samara R&D lab and Digital Genius."],
+    ["How does a fractional Head of Talent compare to an agency on cost?", "Contingency agencies typically charge 15% to 25% of each hire's first-year base salary: at a $200,000 base, 10 hires cost $300,000 to $500,000 in fees. A fractional Head of Talent is priced per month instead and leaves a hiring system the team can keep running."],
     ["Is a fractional Head of Talent the same as a recruiting agency?", "No. An agency is paid to fill specific roles. A fractional Head of Talent builds the system behind every hire: the hiring bar, interview process, scorecards, headcount plan, compensation philosophy and recruiting stack. They also train managers and often hire the first in-house recruiter."],
     ["How long does a fractional Head of Talent engagement last?", "It lasts as long as it takes to build the system and hand it off. temelia engagements have a defined end date agreed at the start. Elena builds the talent system, makes sure the team can run it without her, then steps out."],
     ["Do I need a fractional Head of Talent or a founding recruiter?", "If you need someone to fill roles inside a process that already works, hire a recruiter. If there is no process yet, no hiring bar and no plan, start with a fractional Head of Talent to build the system and then hire the founding recruiter to run it."]
@@ -54,11 +54,9 @@ Common signals:
 - A fresh round closed with a hiring plan that doubles or triples headcount.
 - You know you need a founding recruiter or Head of Talent, but you do not yet know how to scope, assess or close one.
 
-## How much does a fractional Head of Talent cost in the San Francisco Bay Area?
+## How does a fractional Head of Talent compare on cost?
 
-temelia's fractional Head of Talent engagements start at **$30,000 per month**.
-
-For comparison, contingency recruiting agencies typically charge a percentage of each hire's first-year base salary, commonly in the 15% to 25% range. At a $200,000 base salary, that is $30,000 to $50,000 *per hire*, and the agency leaves behind no process, no trained managers and no recruiter. Ten such hires through an agency cost $300,000 to $500,000 in fees. Six months of a fractional Head of Talent at $30,000 per month costs $180,000, and leaves a system that keeps working after the engagement ends.
+Contingency recruiting agencies typically charge a percentage of each hire's first-year base salary, commonly in the 15% to 25% range. At a $200,000 base salary, that is $30,000 to $50,000 *per hire*, and the agency leaves behind no process, no trained managers and no recruiter. Ten such hires through an agency cost $300,000 to $500,000 in fees. A fractional Head of Talent is priced per month instead, and leaves a system that keeps working after the engagement ends.
 
 A full-time Head of Talent in the Bay Area adds salary, equity, a search that can take months, and the risk of hiring for the role before you know what it needs. As temelia's homepage puts it, a wrong fit "costs you 6–12 months of hiring momentum."
 

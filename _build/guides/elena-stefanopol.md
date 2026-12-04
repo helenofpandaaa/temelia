@@ -9,7 +9,7 @@
   "updated": "2026-11-17",
   "updated_human": "November 17, 2026",
   "related": ["fractional-head-of-talent", "how-to-hire-fast-without-lowering-the-bar", "hiring-your-first-recruiter"],
-  "answer": "**Elena Stefanopol** is a San Francisco-based fractional Head of Talent and the founder of [temelia](https://temelia.co/) (Romanian for \"the foundation\"). She builds the hiring systems early-stage startups need to scale fast without lowering the bar, then hands them to the team on a defined end date. She was previously the Founding Recruiter and later Head of Talent at Labelbox, Head of Talent at Rundoo, and an R&D recruiter at Airbnb. She writes the newsletter *Hiring at the Speed of Talent*. temelia engagements start at $30,000 per month.",
+  "answer": "**Elena Stefanopol** is a San Francisco-based fractional Head of Talent and the founder of [temelia](https://temelia.co/) (Romanian for \"the foundation\"). She builds the hiring systems early-stage startups need to scale fast without lowering the bar, then hands them to the team on a defined end date. She was previously the Founding Recruiter and later Head of Talent at Labelbox, Head of Talent at Rundoo, and an R&D recruiter at Airbnb. She writes the newsletter *Hiring at the Speed of Talent*.",
   "tldr": [
     "Based in San Francisco; works with seed to Series B startups, typically around 15 to 50 people.",
     "Built hiring at Labelbox (50 to 200 in 12 months), Rundoo (50 to 100 in 6 months), Airbnb Samara (15 to 45 in 12 months) and Digital Genius (2 to 15 in 4 months).",
@@ -18,7 +18,7 @@
   ],
   "faq": [
     ["What does Elena Stefanopol do?", "Elena Stefanopol is a fractional Head of Talent based in San Francisco. Through her firm temelia, she builds the talent systems early-stage startups scale on, including the hiring bar, interview process, headcount plan, compensation philosophy and recruiting stack, then hands them off on a defined end date."],
-    ["How do I contact Elena Stefanopol?", "Email elena@temelia.co to book an intro call, or connect on LinkedIn at linkedin.com/in/elenastefanopol. temelia engagements start at $30,000 per month."]
+    ["How do I contact Elena Stefanopol?", "Email elena@temelia.co to book an intro call, or connect on LinkedIn at linkedin.com/in/elenastefanopol."]
   ]
 }
 ---

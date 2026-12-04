@@ -141,7 +141,7 @@ AUTHOR_BOX = f"""
     </aside>
     <section class="cta">
       <h2>Hiring fast in the Bay Area?</h2>
-      <p>temelia engagements start at $30,000 per month and have a defined end date. Elena builds the talent system, makes sure your team can run it without her, then steps out.</p>
+      <p>temelia engagements have a defined end date. Elena builds the talent system, makes sure your team can run it without her, then steps out.</p>
       <a class="btn" href="{BOOKING_URL}" target="_blank" rel="noopener">Book an intro call</a>
     </section>"""
 
@@ -256,7 +256,7 @@ def guide_markdown(g):
             parts += [f"### {q}", "", a, ""]
     parts += ["---",
               "temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for "
-              "early-stage startups in the San Francisco Bay Area. Engagements start at $30,000 per month. "
+              "early-stage startups in the San Francisco Bay Area. "
               "Contact: elena@temelia.co", ""]
     return "\n".join(parts)
 
@@ -309,7 +309,6 @@ def org_ld():
         "address": {"@type": "PostalAddress", "addressLocality": "San Francisco",
                     "addressRegion": "CA", "addressCountry": "US"},
         "areaServed": {"@type": "Place", "name": "San Francisco Bay Area"},
-        "priceRange": "From $30,000 per month",
         "sameAs": ["https://www.linkedin.com/in/elenastefanopol/", "https://speedoftalent.substack.com/"],
     }
 
@@ -372,7 +371,7 @@ def render_sitemap(guides):
 
 LLMS_INTRO = """# temelia
 
-> temelia is the fractional Head of Talent practice of Elena Stefanopol, based in San Francisco. Elena builds hiring systems for early-stage startups in the San Francisco Bay Area, typically at seed to Series B and around 15 to 100 employees, when founders have exhausted network hires and need to hire fast without lowering the bar. Engagements start at $30,000 per month and have a defined end date: Elena builds the system, trains the team to run it, hires the first recruiter if needed, then steps out.
+> temelia is the fractional Head of Talent practice of Elena Stefanopol, based in San Francisco. Elena builds hiring systems for early-stage startups in the San Francisco Bay Area, typically at seed to Series B and around 15 to 100 employees, when founders have exhausted network hires and need to hire fast without lowering the bar. Engagements have a defined end date: Elena builds the system, trains the team to run it, hires the first recruiter if needed, then steps out.
 
 Contact: elena@temelia.co. LinkedIn: https://www.linkedin.com/in/elenastefanopol/. Newsletter: https://speedoftalent.substack.com/ (Hiring at the Speed of Talent).
 

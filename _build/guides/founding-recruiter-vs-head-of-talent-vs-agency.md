@@ -16,7 +16,7 @@
     "Many RPOs say seed and Series A startups are too early for them.",
     "The founding recruiter is one of the hardest and riskiest early hires: they must be strategic, hands-on and willing to build from zero again.",
     "A full-time Head of Talent hired too soon can cost 6 to 12 months of hiring momentum.",
-    "A fractional Head of Talent builds the system with an end date. temelia's engagements start at $30,000 per month."
+    "A fractional Head of Talent builds the system with an end date, then hands it to the team."
   ],
   "faq": [
     ["When should a startup hire its first recruiter?", "Hire the first recruiter when hiring volume is steady and a basic system exists for them to run: a hiring bar, an interview process and a headcount plan. Ashby's 2026 data on 1,200+ startups shows that at companies under 25 people, involving a recruiter cuts time to hire by almost 30%."],
@@ -35,7 +35,7 @@
 | RPO (recruitment process outsourcing) | Monthly retainer, usually with volume commitments | Partly, their system | High, predictable volume, usually later stage | Many RPOs say seed and Series A startups are too early |
 | Founding recruiter (full-time) | Salary plus equity | Sometimes | A system exists and volume is steady | One of the hardest, riskiest early hires to get right |
 | Head of Talent (full-time) | Senior salary plus equity | Yes, eventually | 100+ people with a recruiting team to lead | Too soon at Series A: a wrong fit costs 6 to 12 months of momentum |
-| Fractional Head of Talent | Monthly retainer (temelia: from $30,000 per month) | Yes, with an end date | Seed to Series B, network exhausted, hiring plan doubling | Needs founder commitment to adopt the system |
+| Fractional Head of Talent | Monthly retainer | Yes, with an end date | Seed to Series B, network exhausted, hiring plan doubling | Needs founder commitment to adopt the system |
 
 ## Founder-led hiring
 

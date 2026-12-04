@@ -77,4 +77,4 @@ Contract recruiters are useful for a burst of roles inside a process that alread
 Elena Stefanopol, a San Francisco-based fractional Head of Talent and founder of temelia, held the founding recruiter seat herself at Labelbox before becoming its Head of Talent. Hiring a startup's first recruiter is one of the standard parts of a temelia engagement.
 
 ---
-temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for early-stage startups in the San Francisco Bay Area. Engagements start at $30,000 per month. Contact: elena@temelia.co
+temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for early-stage startups in the San Francisco Bay Area. Contact: elena@temelia.co

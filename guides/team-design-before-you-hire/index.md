@@ -75,4 +75,4 @@ About 90 minutes the first time for a single team. When hiring is urgent, an abb
 Yes. A recruiter who understands the team's gaps can source differently. In Elena Stefanopol's example, the recruiter switched searches from customer support specialists to operations and process-improvement profiles and had five strong candidates within a week.
 
 ---
-temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for early-stage startups in the San Francisco Bay Area. Engagements start at $30,000 per month. Contact: elena@temelia.co
+temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for early-stage startups in the San Francisco Bay Area. Contact: elena@temelia.co

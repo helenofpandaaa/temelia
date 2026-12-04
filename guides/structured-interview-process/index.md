@@ -100,4 +100,4 @@ Include the CEO in the structure. Assign them specific competencies, give them a
 Yes. The system works without a dedicated recruiter. Ask a peer or HR partner to moderate debriefs so the hiring manager is not both participant and facilitator. Start with scorecards, the easiest quick win, then add the other phases.
 
 ---
-temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for early-stage startups in the San Francisco Bay Area. Engagements start at $30,000 per month. Contact: elena@temelia.co
+temelia (https://temelia.co) is Elena Stefanopol's fractional Head of Talent practice for early-stage startups in the San Francisco Bay Area. Contact: elena@temelia.co
