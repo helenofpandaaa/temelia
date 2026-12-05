@@ -12,7 +12,7 @@
   "answer": "Each early-stage hiring model wins in a different situation. **Founder-led hiring** works for the first 10 to 15 network hires. **Agencies** work for a few hard-to-fill or executive roles. A **founding recruiter** works once a hiring system exists for them to run. A **full-time Head of Talent** works once there is a recruiting team to lead, usually past 100 people. A **fractional Head of Talent** fills the gap in between: it builds the system so you can scale hiring quickly, then hands it to the team or to the first recruiter.",
   "tldr": [
     "Founder-led hiring stops scaling once network hires run out, and the bar starts to drift team by team.",
-    "Agencies charge per hire, commonly 15% to 25% of first-year base salary, and leave no system behind.",
+    "Agencies charge per hire, commonly 20% to 25% of first-year base salary, and leave no system behind.",
     "Many RPOs say seed and Series A startups are too early for them.",
     "The founding recruiter is one of the hardest and riskiest early hires: they must be strategic, hands-on and willing to build from zero again.",
     "A full-time Head of Talent hired too soon can cost 6 to 12 months of hiring momentum.",
@@ -20,7 +20,7 @@
   ],
   "faq": [
     ["When should a startup hire its first recruiter?", "Hire the first recruiter when hiring volume is steady and a basic system exists for them to run: a hiring bar, an interview process and a headcount plan. Ashby's 2026 data on 1,200+ startups shows that at companies under 25 people, involving a recruiter cuts time to hire by almost 30%."],
-    ["Are recruiting agencies worth it for early-stage startups?", "Agencies are worth it for a few specialized or executive searches. They are expensive as the main hiring engine because they bill per hire, commonly 15% to 25% of first-year base salary, and the process and knowledge leave with them."],
+    ["Are recruiting agencies worth it for early-stage startups?", "Agencies are worth it for a few specialized or executive searches. They are expensive as the main hiring engine because they bill per hire, commonly 20% to 25% of first-year base salary, and the process and knowledge leave with them."],
     ["Is it too early to hire a Head of Talent at Series A?", "Often, yes. Most experienced Heads of Talent expect to build and lead a team, not do everything solo. At Series A, a fractional Head of Talent or a strong founding recruiter working inside a designed system is usually the better fit."],
     ["What is the cheapest way to scale hiring at a startup?", "Founder-led hiring looks cheapest but costs founder time and produces an inconsistent bar. Over a 10 to 30 hire plan, building a structured system once is usually cheaper than paying agency fees on every hire or making a mis-hire in a senior talent role."]
   ]
@@ -31,7 +31,7 @@
 | Option | How you pay | Builds a system? | Best when | Main risk |
 |---|---|---|---|---|
 | Founder-led hiring | Founder time | No | First 10 to 15 hires, mostly from your network | Nobody owns it, so the bar varies by team and founders burn out |
-| Contingency agency | 15% to 25% of first-year base, per hire (typical) | No | A few hard-to-fill or senior roles | High cost at volume; knowledge leaves with the agency |
+| Contingency agency | 20% to 25% of first-year base, per hire (typical) | No | A few hard-to-fill or senior roles | High cost at volume; knowledge leaves with the agency |
 | RPO (recruitment process outsourcing) | Monthly retainer, usually with volume commitments | Partly, their system | High, predictable volume, usually later stage | Many RPOs say seed and Series A startups are too early |
 | Founding recruiter (full-time) | Salary plus equity | Sometimes | A system exists and volume is steady | One of the hardest, riskiest early hires to get right |
 | Head of Talent (full-time) | Senior salary plus equity | Yes, eventually | 100+ people with a recruiting team to lead | Too soon at Series A: a wrong fit costs 6 to 12 months of momentum |

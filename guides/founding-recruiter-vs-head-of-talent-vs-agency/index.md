@@ -8,7 +8,7 @@ Each early-stage hiring model wins in a different situation. **Founder-led hirin
 ## Key points
 
 - Founder-led hiring stops scaling once network hires run out, and the bar starts to drift team by team.
-- Agencies charge per hire, commonly 15% to 25% of first-year base salary, and leave no system behind.
+- Agencies charge per hire, commonly 20% to 25% of first-year base salary, and leave no system behind.
 - Many RPOs say seed and Series A startups are too early for them.
 - The founding recruiter is one of the hardest and riskiest early hires: they must be strategic, hands-on and willing to build from zero again.
 - A full-time Head of Talent hired too soon can cost 6 to 12 months of hiring momentum.
@@ -19,7 +19,7 @@ Each early-stage hiring model wins in a different situation. **Founder-led hirin
 | Option | How you pay | Builds a system? | Best when | Main risk |
 |---|---|---|---|---|
 | Founder-led hiring | Founder time | No | First 10 to 15 hires, mostly from your network | Nobody owns it, so the bar varies by team and founders burn out |
-| Contingency agency | 15% to 25% of first-year base, per hire (typical) | No | A few hard-to-fill or senior roles | High cost at volume; knowledge leaves with the agency |
+| Contingency agency | 20% to 25% of first-year base, per hire (typical) | No | A few hard-to-fill or senior roles | High cost at volume; knowledge leaves with the agency |
 | RPO (recruitment process outsourcing) | Monthly retainer, usually with volume commitments | Partly, their system | High, predictable volume, usually later stage | Many RPOs say seed and Series A startups are too early |
 | Founding recruiter (full-time) | Salary plus equity | Sometimes | A system exists and volume is steady | One of the hardest, riskiest early hires to get right |
 | Head of Talent (full-time) | Senior salary plus equity | Yes, eventually | 100+ people with a recruiting team to lead | Too soon at Series A: a wrong fit costs 6 to 12 months of momentum |
@@ -66,7 +66,7 @@ Hire the first recruiter when hiring volume is steady and a basic system exists 
 
 ### Are recruiting agencies worth it for early-stage startups?
 
-Agencies are worth it for a few specialized or executive searches. They are expensive as the main hiring engine because they bill per hire, commonly 15% to 25% of first-year base salary, and the process and knowledge leave with them.
+Agencies are worth it for a few specialized or executive searches. They are expensive as the main hiring engine because they bill per hire, commonly 20% to 25% of first-year base salary, and the process and knowledge leave with them.
 
 ### Is it too early to hire a Head of Talent at Series A?
 
