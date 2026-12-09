@@ -29,7 +29,7 @@ ORG_ID = f"{SITE}/#organization"
 PERSON_ID = f"{SITE}/#elena"
 WEBSITE_ID = f"{SITE}/#website"
 
-BOOKING_URL = "https://calendar.proton.me/bookings#3gFM4cFk7d0RPZbrBnx_1GV9eL0Fg8fDfBWRReKhZmw="
+BOOKING_URL = "https://calendar.app.google/onTxD7CsmhRT7LGJ8"
 
 
 def load_guides():
