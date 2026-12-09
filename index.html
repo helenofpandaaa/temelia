@@ -172,7 +172,8 @@
     .tagline { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
 
     /* Hero */
-    .hero { padding-block: clamp(48px, 9vw, 96px) clamp(40px, 6vw, 64px); }
+    .hero { padding-block: clamp(48px, 9vw, 96px) clamp(16px, 3vw, 28px); }
+    .hero + .problem { padding-top: clamp(20px, 3vw, 32px); }
     .hero h1 { font-size: clamp(34px, 5.6vw, 58px); line-height: 1.05; letter-spacing: -0.02em; max-width: 18ch; }
     .hero .sub { margin: 20px 0 0; font-family: var(--display); font-weight: 700; font-size: clamp(20px, 2.4vw, 26px); line-height: 1.25; color: var(--green); }
     .hero .sub span { color: var(--coral); }
@@ -187,12 +188,27 @@
 
     section { padding-block: clamp(36px, 6vw, 56px); }
 
-    /* Problem */
+    /* Problem / comparison */
     .problem h2 { font-size: clamp(24px, 3vw, 30px); margin-bottom: 28px; }
-    .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
-    .col { padding-top: 14px; border-top: 1px solid var(--plum); }
-    .col h3 { font-size: 20px; margin-bottom: 8px; }
-    .col p { margin: 0; }
+    .compare { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+    .compare th, .compare td { text-align: left; vertical-align: top; padding: 14px 14px; border-top: 1px solid var(--line); }
+    .compare thead th { font-family: var(--display); font-size: 18px; border-top: 0; border-bottom: 1.5px solid var(--plum); padding-bottom: 12px; }
+    .compare thead td { border-top: 0; border-bottom: 1.5px solid var(--plum); }
+    .compare tbody th { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); padding-top: 17px; }
+    .compare thead td:first-child { width: 14%; }
+    .compare .us { background: var(--plum); color: var(--cream); }
+    .compare thead .us { color: var(--gold); border-radius: 10px 10px 0 0; border-bottom-color: var(--plum); }
+    .compare tbody tr:last-child .us { border-radius: 0 0 10px 10px; }
+    .compare tbody .us { border-top-color: rgba(251,245,234,0.18); }
+    @media (max-width: 760px) {
+      .compare, .compare tbody, .compare tr, .compare td, .compare th { display: block; width: auto; }
+      .compare thead { display: none; }
+      .compare tr { margin-bottom: 18px; }
+      .compare tbody th { padding: 0 0 6px; border: 0; }
+      .compare td { display: grid; grid-template-columns: 9.5em 1fr; gap: 12px; padding: 10px 12px; }
+      .compare td::before { content: attr(data-label); font-family: var(--display); font-weight: 700; }
+      .compare tbody .us, .compare tbody tr:last-child .us { border-radius: 8px; }
+    }
 
     /* Why me */
     .why { background: var(--plum); color: var(--cream); border-radius: 10px; padding: clamp(28px, 5vw, 48px); }
@@ -201,15 +217,26 @@
     .why p { margin: 16px 0 0; font-size: 18px; color: rgba(251,245,234,0.92); max-width: 60ch; }
 
     /* What I build */
-    .build ul {
-      list-style: none; margin: 0; padding: 0;
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px 28px;
-    }
-    .build li { display: flex; align-items: center; gap: 12px; }
-    .build li::before {
-      content: ""; flex-shrink: 0; width: 7px; height: 7px;
+    .phases { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
+    .phase { padding-top: 14px; border-top: 1px solid var(--plum); }
+    .ph-num { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--coral); }
+    .phase h3 { font-size: 22px; margin-top: 2px; }
+    .phase .outcome { margin: 8px 0 14px; font-weight: 500; }
+    .phase ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 15px; color: var(--muted); }
+    .phase li { display: flex; align-items: center; gap: 10px; }
+    .phase li::before {
+      content: ""; flex-shrink: 0; width: 6px; height: 6px;
       background: var(--plum); transform: rotate(45deg);
     }
+
+    /* How it ends */
+    .handoff { padding-top: clamp(36px, 6vw, 56px); }
+    .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+    .steps li { display: flex; gap: 14px; align-items: flex-start; background: var(--sand); border-radius: 10px; padding: 20px; }
+    .step-n { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--green); color: var(--cream); font-family: var(--display); font-weight: 700; display: grid; place-items: center; }
+    .steps h3 { font-size: 18px; line-height: 1.3; margin-top: 4px; }
+    .steps .ph-num { margin-top: 5px; }
+    .steps p { margin: 10px 0 0; font-size: 15px; color: var(--muted); }
 
     /* Examples */
     .rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
@@ -222,17 +249,19 @@
     .ex .metric { display: block; margin-top: 4px; font-size: 15px; color: var(--muted); }
 
     /* Backers */
-    .backers { display: flex; align-items: center; gap: 16px 24px; flex-wrap: wrap; }
-    .backers .eyebrow { margin: 0; }
-    .backers .logos { display: flex; flex-wrap: wrap; gap: 12px; }
-    .backers img { width: 40px; height: 40px; border-radius: 6px; object-fit: cover; display: block; }
+    .backers .eyebrow { margin: 0 0 18px; }
+    .backers .logos { display: grid; grid-template-columns: repeat(5, auto); justify-content: space-between; gap: 14px 16px; }
+    .backers .vc { white-space: nowrap; }
+    @media (max-width: 760px) { .backers .logos { grid-template-columns: repeat(2, 1fr); } .backers .vc { white-space: normal; } }
+    .backers .vc { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; }
+    .backers img { width: 28px; height: 28px; border-radius: 5px; object-fit: cover; display: block; }
 
     /* Contact */
     .contact {
-      background: var(--sand); border-radius: 10px; padding: clamp(28px, 5vw, 44px);
+      background: var(--sand); border-radius: 10px; padding: clamp(20px, 3vw, 26px) clamp(22px, 4vw, 36px);
       display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap;
     }
-    .contact .display { font-size: clamp(28px, 3.6vw, 36px); margin-bottom: 12px; }
+    .contact .display { font-size: clamp(24px, 3vw, 30px); margin-bottom: 6px; }
     .contact .name { font-weight: 600; font-size: 19px; }
     .contact .meta { color: var(--muted); font-size: 15px; }
     .contact .meta b { font-family: var(--display); color: var(--plum); }
@@ -269,48 +298,70 @@
 
       <section class="hero">
         <h1>I build the talent systems that unlock your next milestone.</h1>
-        <p class="sub">So your first talent hire doesn’t have to be a <span>unicorn.</span></p>
         <p class="lede">You’ve hired your initial team from your network, maybe with help from your VCs and friends of friends. Now you need to scale, and fast.</p>
         <a class="btn" href="https://calendar.app.google/onTxD7CsmhRT7LGJ8" target="_blank" rel="noopener">Book an intro call</a>
       </section>
 
       <section class="problem">
         <h2>None of the usual options fit.</h2>
-        <div class="cols">
-          <div class="col">
-            <h3>Founder-led hiring</h3>
-            <p><b>High agency costs</b>, and RPOs telling you it’s too early. Nobody owns it, so everyone is winging it, the bar varies team to team and you end up in talent wars you don’t need.</p>
-          </div>
-          <div class="col">
-            <h3>Founding recruiter</h3>
-            <p>One of the <b>hardest roles to fill</b>, and your highest risk hire. You need someone strategic, hands-on and willing to do it again. Very few are all three.</p>
-          </div>
-          <div class="col">
-            <h3>Head of Talent</h3>
-            <p>Probably <b>too soon</b>. Most expect to build their own team, not do everything solo, and a wrong fit costs you 6–12 months of hiring momentum.</p>
-          </div>
+        <div class="compare-wrap">
+          <table class="compare">
+            <thead>
+              <tr>
+                <td></td>
+                <th scope="col">Founder-led hiring</th>
+                <th scope="col">Founding recruiter</th>
+                <th scope="col">Head of Talent</th>
+                <th scope="col" class="us">temelia</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Cost</th>
+                <td data-label="Founder-led hiring"><span><b>High agency fees</b> on every hire, plus your own time</span></td>
+                <td data-label="Founding recruiter"><span>Full-time salary and equity</span></td>
+                <td data-label="Head of Talent"><span>Senior salary and equity, then the team they’ll want</span></td>
+                <td data-label="temelia" class="us"><span>Fixed term, with an end date agreed up front</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Getting started</th>
+                <td data-label="Founder-led hiring"><span>Already happening, but nobody owns it</span></td>
+                <td data-label="Founding recruiter"><span>One of the <b>hardest roles to fill</b></span></td>
+                <td data-label="Head of Talent"><span>A long search for a senior leader</span></td>
+                <td data-label="temelia" class="us"><span>Week one</span></td>
+              </tr>
+              <tr>
+                <th scope="row">Risk</th>
+                <td data-label="Founder-led hiring"><span>The bar varies team to team, and you end up in talent wars you don’t need</span></td>
+                <td data-label="Founding recruiter"><span>Your highest-risk hire. Strategic, hands-on and willing to do it again? Very few are all three.</span></td>
+                <td data-label="Head of Talent"><span>Probably <b>too soon</b>. A wrong fit costs 6–12 months of hiring momentum.</span></td>
+                <td data-label="temelia" class="us"><span>A playbook I’ve run 0–1 so many times, from seed through late&nbsp;Series&nbsp;E</span></td>
+              </tr>
+              <tr>
+                <th scope="row">What you’re left with</th>
+                <td data-label="Founder-led hiring"><span>Busy founders and no system</span></td>
+                <td data-label="Founding recruiter"><span>One person doing everything solo</span></td>
+                <td data-label="Head of Talent"><span>A leader still waiting for a team</span></td>
+                <td data-label="temelia" class="us"><span><b>Systems your team can run</b>, and a recruiter I hired to own them</span></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </section>
 
       <div class="why">
         <h2 class="eyebrow">Why me</h2>
         <p class="display" style="margin:0;color:var(--cream)">Fractional Head of Talent with an end date.</p>
-        <p>I build the systems you need, make sure your team can run it without me, then work myself out of the job. I’ve done 0–1 builds my entire career across AI, deep tech, consumer and SMB software.</p>
+        <p>I build the systems you need, hire the recruiter who will own them, and make sure your team can run it all without me. I’ve done 0–1 builds my entire career across AI, deep tech, consumer and SMB software.</p>
       </div>
 
-      <section class="build">
-        <h2 class="eyebrow">What I build</h2>
-        <ul>
-          <li>Hiring bar &amp; talent philosophy</li>
-          <li>Interview process &amp; competencies</li>
-          <li>Role scoping &amp; job descriptions</li>
-          <li>Org design &amp; headcount planning</li>
-          <li>Compensation philosophy</li>
-          <li>Recruiting &amp; people tech stack</li>
-          <li>Leveling &amp; promotions</li>
-          <li>Manager training &amp; coaching</li>
-          <li>Hiring your first recruiter</li>
-        </ul>
+      <section class="handoff">
+        <h2 class="eyebrow">How it works</h2>
+        <ol class="steps">
+          <li><span class="step-n">1</span><div><div class="ph-num">Foundation</div><h3>Everyone hires to the same bar, with the same process.</h3></div></li>
+          <li><span class="step-n">2</span><div><div class="ph-num">Growth</div><h3>You know who to hire next, what to pay, and your managers can interview well.</h3></div></li>
+          <li><span class="step-n">3</span><div><div class="ph-num">Scale &amp; hand off</div><h3>People can see how to grow here, and someone owns hiring for good.</h3></div></li>
+        </ol>
       </section>
 
       <hr class="rule">
@@ -358,15 +409,15 @@
       <section class="backers">
         <h2 class="eyebrow">Worked with companies backed by</h2>
         <div class="logos">
-          <img src="assets/logos/a16z.jpg" alt="a16z" title="a16z" width="40" height="40">
-          <img src="assets/logos/battery-ventures.jpg" alt="Battery Ventures" title="Battery Ventures" width="40" height="40">
-          <img src="assets/logos/bessemer.jpg" alt="Bessemer Venture Partners" title="Bessemer Venture Partners" width="40" height="40">
-          <img src="assets/logos/b-capital.jpg" alt="B Capital" title="B Capital" width="40" height="40">
-          <img src="assets/logos/first-round.jpg" alt="First Round Capital" title="First Round Capital" width="40" height="40">
-          <img src="assets/logos/gradient-ventures.jpg" alt="Gradient Ventures" title="Gradient Ventures" width="40" height="40">
-          <img src="assets/logos/kleiner-perkins.jpg" alt="Kleiner Perkins" title="Kleiner Perkins" width="40" height="40">
-          <img src="assets/logos/sequoia.jpg" alt="Sequoia Capital" title="Sequoia Capital" width="40" height="40">
-          <img src="assets/logos/y-combinator.jpg" alt="Y Combinator" title="Y Combinator" width="40" height="40">
+          <span class="vc"><img src="assets/logos/a16z.jpg" alt="" width="28" height="28">a16z</span>
+          <span class="vc"><img src="assets/logos/battery-ventures.jpg" alt="" width="28" height="28">Battery Ventures</span>
+          <span class="vc"><img src="assets/logos/bessemer.jpg" alt="" width="28" height="28">Bessemer Venture Partners</span>
+          <span class="vc"><img src="assets/logos/b-capital.jpg" alt="" width="28" height="28">B Capital</span>
+          <span class="vc"><img src="assets/logos/first-round.jpg" alt="" width="28" height="28">First Round Capital</span>
+          <span class="vc"><img src="assets/logos/gradient-ventures.jpg" alt="" width="28" height="28">Gradient Ventures</span>
+          <span class="vc"><img src="assets/logos/kleiner-perkins.jpg" alt="" width="28" height="28">Kleiner Perkins</span>
+          <span class="vc"><img src="assets/logos/sequoia.jpg" alt="" width="28" height="28">Sequoia Capital</span>
+          <span class="vc"><img src="assets/logos/y-combinator.jpg" alt="" width="28" height="28">Y Combinator</span>
         </div>
       </section>
 
