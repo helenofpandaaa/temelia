@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>temelia | Talent foundation for early-stage startups</title>
-  <meta name="description" content="Fractional Head of Talent with an end date. Elena Stefanopol builds the talent systems that unlock your next milestone.">
+  <meta name="description" content="Your growth runs on hiring. Elena Stefanopol builds the engine: a Fractional Head of Talent with an end date.">
   <link rel="canonical" href="https://temelia.co/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="temelia">
   <meta property="og:title" content="temelia | Fractional Head of Talent for San Francisco startups">
-  <meta property="og:description" content="Elena Stefanopol builds the talent systems that unlock your next milestone. Fractional Head of Talent with an end date.">
+  <meta property="og:description" content="Your growth runs on hiring. Elena Stefanopol builds the engine: a Fractional Head of Talent with an end date.">
   <meta property="og:url" content="https://temelia.co/">
   <meta property="og:image" content="https://temelia.co/assets/og-default.png">
   <meta property="og:image:width" content="1200">
@@ -173,8 +173,8 @@
 
     /* Hero */
     .hero { padding-block: clamp(48px, 9vw, 96px) clamp(16px, 3vw, 28px); }
-    .hero + .problem { padding-top: clamp(20px, 3vw, 32px); }
-    .hero h1 { font-size: clamp(34px, 5.6vw, 58px); line-height: 1.05; letter-spacing: -0.02em; max-width: 18ch; }
+    .hero + .problem { padding-top: clamp(36px, 5vw, 56px); }
+    .hero h1 { font-size: clamp(34px, 5.6vw, 58px); line-height: 1.05; letter-spacing: -0.02em; max-width: 22ch; }
     .hero .sub { margin: 20px 0 0; font-family: var(--display); font-weight: 700; font-size: clamp(20px, 2.4vw, 26px); line-height: 1.25; color: var(--green); }
     .hero .sub span { color: var(--coral); }
     .hero .lede { margin: 24px 0 0; font-size: 19px; max-width: 46ch; }
@@ -189,7 +189,7 @@
     section { padding-block: clamp(36px, 6vw, 56px); }
 
     /* Problem / comparison */
-    .problem h2 { font-size: clamp(24px, 3vw, 30px); margin-bottom: 28px; }
+    .problem h2 { font-size: clamp(24px, 3vw, 30px); margin-bottom: 4px; }
     .compare { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
     .compare th, .compare td { text-align: left; vertical-align: top; padding: 14px 14px; border-top: 1px solid var(--line); }
     .compare thead th { font-family: var(--display); font-size: 18px; border-top: 0; border-bottom: 1.5px solid var(--plum); padding-bottom: 12px; }
@@ -197,6 +197,15 @@
     .compare tbody th { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green); padding-top: 17px; }
     .compare thead td:first-child { width: 14%; }
     .compare .us { background: var(--plum); color: var(--cream); }
+    .compare thead th { vertical-align: bottom; }
+    .compare thead th.us { position: relative; padding-top: 34px; font-size: 22px; }
+    .compare .badge { position: absolute; top: 10px; left: 14px; background: var(--gold); color: var(--plum); font-family: var(--body); font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
+    .compare tbody td:not(.us) { color: var(--muted); }
+    .compare tbody td:not(.us) b { color: var(--muted); font-weight: 600; }
+    .compare tbody td > span { display: block; position: relative; padding-left: 20px; }
+    .compare tbody td > span::before { position: absolute; left: 0; top: 0; font-weight: 700; }
+    .compare tbody td:not(.us) > span::before { content: "✕"; color: var(--coral); }
+    .compare tbody td.us > span::before { content: "✓"; color: var(--gold); }
     .compare thead .us { color: var(--gold); border-radius: 10px 10px 0 0; border-bottom-color: var(--plum); }
     .compare tbody tr:last-child .us { border-radius: 0 0 10px 10px; }
     .compare tbody .us { border-top-color: rgba(251,245,234,0.18); }
@@ -231,6 +240,7 @@
 
     /* How it ends */
     .handoff { padding-top: clamp(36px, 6vw, 56px); }
+    .handoff .intro { margin: -6px 0 18px; }
     .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
     .steps li { display: flex; gap: 14px; align-items: flex-start; background: var(--sand); border-radius: 10px; padding: 20px; }
     .step-n { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--green); color: var(--cream); font-family: var(--display); font-weight: 700; display: grid; place-items: center; }
@@ -248,6 +258,7 @@
     .ex p { margin: 6px 0 0; }
     .ex .started { margin: 6px 0 0; font-size: 15px; color: var(--muted); }
     .ex .started b { color: var(--plum); font-weight: 600; }
+    .ex .metric .mult { font-family: var(--display); font-weight: 700; color: var(--coral); margin-right: 6px; font-size: 19px; }
     .ex .metric { display: block; margin-top: 4px; font-size: 15px; color: var(--muted); }
 
     /* Backers */
@@ -299,7 +310,7 @@
     <div class="wrap">
 
       <section class="hero">
-        <h1>I build the talent systems that unlock your next milestone.</h1>
+        <h1>Your growth runs on hiring.<br>I build the engine.</h1>
         <p class="lede">You’ve hired your initial team from your network, maybe with help from your VCs and friends of friends. Now you need to scale, and fast.</p>
         <a class="btn" href="https://calendar.app.google/onTxD7CsmhRT7LGJ8" target="_blank" rel="noopener">Book an intro call</a>
       </section>
@@ -314,7 +325,7 @@
                 <th scope="col">Founder-led hiring</th>
                 <th scope="col">Founding recruiter</th>
                 <th scope="col">Head of Talent</th>
-                <th scope="col" class="us">temelia</th>
+                <th scope="col" class="us"><span class="badge">Built for your stage</span>temelia</th>
               </tr>
             </thead>
             <tbody>
@@ -330,14 +341,14 @@
                 <td data-label="Founder-led hiring"><span>Already happening, but nobody owns it</span></td>
                 <td data-label="Founding recruiter"><span>One of the <b>hardest roles to fill</b></span></td>
                 <td data-label="Head of Talent"><span>A long search for a senior leader</span></td>
-                <td data-label="temelia" class="us"><span>Week one</span></td>
+                <td data-label="temelia" class="us"><span>Week one, and hiring keeps moving</span></td>
               </tr>
               <tr>
                 <th scope="row">Risk</th>
                 <td data-label="Founder-led hiring"><span>The bar varies team to team, and you end up in talent wars you don’t need</span></td>
                 <td data-label="Founding recruiter"><span>Your highest-risk hire. Strategic, hands-on and willing to do it again? Very few are all three.</span></td>
                 <td data-label="Head of Talent"><span>Probably <b>too soon</b>. A wrong fit costs 6–12 months of hiring momentum.</span></td>
-                <td data-label="temelia" class="us"><span>A playbook I’ve run 0–1 so many times, from seed through late&nbsp;Series&nbsp;E</span></td>
+                <td data-label="temelia" class="us"><span>I’ve seen what works from seed to late&nbsp;Series&nbsp;E, and I build what fits&nbsp;you</span></td>
               </tr>
               <tr>
                 <th scope="row">What you’re left with</th>
@@ -359,6 +370,7 @@
 
       <section class="handoff">
         <h2 class="eyebrow">How it works</h2>
+        <p class="intro">Hiring does not pause while we build. I use a couple of your open roles to test what’s working and what isn’t, and we iterate from there. Where they pay off, I bring in the right agencies or RPOs and manage them to your bar.</p>
         <ol class="steps">
           <li><span class="step-n">1</span><div><div class="ph-num">Foundation</div><h3>Everyone hires to the same bar, with the same process.</h3></div></li>
           <li><span class="step-n">2</span><div><div class="ph-num">Growth</div><h3>You know who to hire next, what to pay, and your managers can interview well.</h3></div></li>
@@ -377,7 +389,7 @@
               <h3>Digital Genius</h3>
               <div class="stage">Seed · London to SF</div>
               <p class="started"><b>Started:</b> No US presence, no recruiter, and a Series A that depended on building the SF team.</p>
-              <p>Built the US team that unlocked the Series A.<span class="metric">2 → 15 people in 4 months</span></p>
+              <p>Built the US team that unlocked the Series A.<span class="metric"><b class="mult">7.5x</b> 2 → 15 people in 4 months</span></p>
             </div>
           </div>
           <div class="ex">
@@ -386,7 +398,7 @@
               <h3>Airbnb Samara</h3>
               <div class="stage">Confidential R&amp;D lab</div>
               <p class="started"><b>Started:</b> Highly specialized roles for a confidential lab, with no public brand to recruit on.</p>
-              <p>Hired the specialist team that spun out as Samara.<span class="metric">15 → 45 people in 12 months</span></p>
+              <p>Hired the specialist team that spun out as Samara.<span class="metric"><b class="mult">3x</b> 15 → 45 people in 12 months</span></p>
             </div>
           </div>
           <div class="ex">
@@ -395,7 +407,7 @@
               <h3>Labelbox</h3>
               <div class="stage">Series B</div>
               <p class="started"><b>Started:</b> Founder-led hiring on heavy agency spend.</p>
-              <p>Built the talent machine through Series D.<span class="metric">50 → 200 people in 12 months</span></p>
+              <p>Built the talent machine through Series D.<span class="metric"><b class="mult">4x</b> 50 → 200 people in 12 months</span></p>
             </div>
           </div>
           <div class="ex">
@@ -404,7 +416,7 @@
               <h3>Rundoo</h3>
               <div class="stage">Series B</div>
               <p class="started"><b>Started:</b> Founders doing all the hiring and struggling to close.</p>
-              <p>Built the team behind 3x ARR.<span class="metric">50 → 100 people in 6 months</span></p>
+              <p>Built the team behind 3x ARR.<span class="metric"><b class="mult">2x</b> 50 → 100 people in 6 months</span></p>
             </div>
           </div>
         </div>
