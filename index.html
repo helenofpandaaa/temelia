@@ -226,7 +226,7 @@
     .why p { margin: 16px 0 0; font-size: 18px; color: rgba(251,245,234,0.92); max-width: 60ch; }
     .why-head { display: flex; align-items: center; gap: clamp(28px, 4vw, 44px); }
     .why-photo { flex-shrink: 0; width: 168px; height: 168px; border-radius: 50%; object-fit: cover; border: 4px solid var(--cream); box-shadow: 0 0 0 4px var(--green); }
-    @media (max-width: 760px) { .why-head { flex-direction: column; align-items: flex-start; gap: 20px; } .why-photo { width: 112px; height: 112px; } }
+    @media (max-width: 760px) { .why-head { flex-direction: column; align-items: flex-start; gap: 20px; } .why-photo { align-self: center; } .why-photo { width: 112px; height: 112px; } }
 
     /* What I build */
     .phases { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
